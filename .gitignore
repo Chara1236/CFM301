@@ -20,3 +20,6 @@ Mutual Funds/Data/fees_download_log.csv
 Mutual Funds/Data/expense_ratio_by_year.csv
 Mutual Funds/Data/turnover_by_year.csv
 ~$*.docx
+
+# Project 6: tables and figures the notebook recreates on every run
+Real Estate/output/
